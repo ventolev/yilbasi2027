@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Yeni Yıl İçin Sana Özel ✨ 2027</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-burgundy: #98253a;
+            --bg-burgundy-deep: #7d1d2f;
+            --gold-heading: #e8c796;
+            --gold-bright: #f4dca9;
+            --btn-green: #1d6f42;
+            --btn-green-hover: #175a35;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            min-height: 100vh;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: radial-gradient(circle at 50% 35%, #a82b42 0%, var(--bg-burgundy) 58%, var(--bg-burgundy-deep) 100%);
+            color: #ffffff;
+        }
+
+        .font-serif-gold {
+            font-family: 'Playfair Display', serif;
+            color: var(--gold-heading);
+        }
+
+        /* Gentle, mobile-friendly background snowfall */
+        #bgSnowCanvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 2;
+            transform: translateZ(0);
+            will-change: transform;
+        }
+
+        /* Fixed decorative corners */
+        .corner-garland {
+            position: fixed;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 15;
+            filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.28));
+        }
+
+        .corner-santa {
+            position: fixed;
+            bottom: 0;
+            right: 4px;
+            pointer-events: none;
+            z-index: 15;
+            filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.3));
+        }
+
+        .santa-arm {
+            transform-origin: 48px 54px;
+            animation: santaWave 2.8s ease-in-out infinite;
+        }
+
+        @keyframes santaWave {
+            0%, 100% { transform: rotate(0deg); }
+            50% { transform: rotate(-14deg); }
+        }
+
+        /* Sound toggle */
+        .sound-btn {
+            position: fixed;
+            top: 16px;
+            right: 16px;
+            width: 44px;
+            height: 44px;
+            border-radius: 9999px;
+            background: rgba(255, 255, 255, 0.14);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 50;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .sound-btn:hover {
+            background: rgba(255, 255, 255, 0.24);
+            transform: scale(1.06);
+        }
+
+        /* 5-Stage Screens */
+        .screen {
+            position: fixed;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 64px 20px 56px;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(10px);
+            transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+            z-index: 10;
+            overflow-y: auto;
+        }
+
+        .screen.active {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateY(0);
+        }
+
+        /* Buttons */
+        .btn-green {
+            background-color: var(--btn-green);
+            color: #ffffff;
+            font-weight: 600;
+            border-radius: 9999px;
+            padding: 11px 28px;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+
+        .btn-green:hover {
+            background-color: var(--btn-green-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-soft {
+            background: rgba(255, 255, 255, 0.14);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.32);
+            border-radius: 9999px;
+            padding: 10px 24px;
+            font-weight: 500;
+            cursor: pointer;
+            backdrop-filter: blur(4px);
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .btn-soft:hover {
+            background: rgba(255, 255, 255, 0.24);
+            transform: translateY(-2px);
+        }
+
+        .btn-soft.active-leds {
+            background: rgba(244, 220, 169, 0.25);
+            border-color: var(--gold-bright);
+            color: var(--gold-bright);
+        }
+
+        /* Stage 1: Navy Gift Box */
+        .gift-wrapper {
+            cursor: pointer;
+            display: inline-block;
+            overflow: visible !important;
+            filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.32));
+            transition: transform 0.25s ease;
+            animation: giftFloat 3.4s ease-in-out infinite;
+        }
+
+        .gift-wrapper svg {
+            overflow: visible !important;
+        }
+
+        .gift-wrapper:hover {
+            transform: scale(1.06);
+        }
+
+        .gift-wrapper.opening {
+            animation: none;
+        }
+
+        @keyframes giftFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        .gift-lid {
+            transform-origin: 20px 68px;
+            transition: transform 0.65s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .gift-wrapper.opening .gift-lid {
+            transform: translate(-18px, -44px) rotate(-25deg);
+        }
+
+        /* Stage 2: Star Cards & Steady LED Fairy Lights */
+        .star-card {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1.5px solid rgba(255, 255, 255, 0.16);
+            border-radius: 16px;
+            padding: 10px 12px;
+            min-width: 72px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+        }
+
+        .star-card:hover {
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.14);
+        }
+
+        .star-card.selected {
+            border-color: var(--gold-bright);
+            background: rgba(255, 255, 255, 0.18);
+            box-shadow: 0 0 14px rgba(244, 220, 169, 0.35);
+        }
+
+        .led-bulb {
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .tree-leds-on .led-bulb {
+            opacity: 1;
+            filter: drop-shadow(0 0 5px currentColor) drop-shadow(0 0 2px #fff7db);
+        }
+
+        /* Stage 3: Polaroid & Typewriter Card */
+        .polaroid {
+            background: #ffffff;
+            padding: 12px 12px 26px 12px;
+            border-radius: 6px;
+            box-shadow: 0 18px 38px rgba(0, 0, 0, 0.34);
+            transform: rotate(-4deg);
+            transition: transform 0.3s ease;
+            max-width: 245px;
+            width: 100%;
+        }
+
+        .polaroid:hover {
+            transform: rotate(-1deg) scale(1.02);
+        }
+
+        .message-card {
+            background: #ffffff;
+            color: #3a1f25;
+            border-radius: 20px;
+            padding: 26px 26px;
+            box-shadow: 0 18px 38px rgba(0, 0, 0, 0.28);
+            max-width: 390px;
+            width: 100%;
+        }
+
+        .typewriter-cursor::after {
+            content: '|';
+            color: #98253a;
+            margin-left: 2px;
+            animation: blink 0.85s infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        /* Stage 4: Santa Sleigh & Snow Globe */
+        .sleigh-track {
+            position: fixed;
+            top: 18%;
+            left: -260px;
+            width: 220px;
+            opacity: 0.24;
+            pointer-events: none;
+            z-index: 3;
+            animation: flySleigh 24s linear infinite;
+        }
+
+        @keyframes flySleigh {
+            0% { transform: translateX(0) translateY(0); }
+            50% { transform: translateX(calc(50vw + 260px)) translateY(-16px); }
+            100% { transform: translateX(calc(100vw + 520px)) translateY(6px); }
+        }
+
+        .globe-wrap {
+            position: relative;
+            cursor: grab;
+            filter: drop-shadow(0 20px 32px rgba(0, 0, 0, 0.34));
+            display: inline-block;
+            touch-action: none;
+        }
+
+        .globe-wrap:active {
+            cursor: grabbing;
+        }
+
+        .globe-wrap.shaking {
+            animation: shakeGlobe 0.65s ease-in-out;
+        }
+
+        @keyframes shakeGlobe {
+            0%, 100% { transform: rotate(0deg) translateX(0); }
+            15% { transform: rotate(-6deg) translateX(-8px); }
+            30% { transform: rotate(6deg) translateX(8px); }
+            45% { transform: rotate(-5deg) translateX(-6px); }
+            60% { transform: rotate(5deg) translateX(6px); }
+            75% { transform: rotate(-2deg) translateX(-3px); }
+            90% { transform: rotate(2deg) translateX(3px); }
+        }
+
+        /* Stage 5: Envelope & Modal */
+        .envelope-btn {
+            cursor: pointer;
+            display: inline-block;
+            filter: drop-shadow(0 16px 26px rgba(0, 0, 0, 0.3));
+            transition: transform 0.25s ease;
+        }
+
+        .envelope-btn:hover {
+            transform: scale(1.05) translateY(-4px);
+        }
+
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(24, 6, 12, 0.68);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.35s ease;
+            z-index: 60;
+        }
+
+        .modal-backdrop.open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .modal-card {
+            background: #ffffff;
+            color: #3a1f25;
+            border-radius: 22px;
+            max-width: 500px;
+            width: 100%;
+            max-height: 86vh;
+            overflow-y: auto;
+            padding: 32px 28px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+            transform: scale(0.94) translateY(12px);
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .modal-backdrop.open .modal-card {
+            transform: scale(1) translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Gentle Background Snowfall Canvas -->
+    <canvas id="bgSnowCanvas"></canvas>
+
+    <!-- Top-Left Fixed Garland & Bells -->
+    <svg class="corner-garland w-28 sm:w-40" viewBox="0 0 170 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M-8,12 Q45,-2 104,40 Q52,60 -8,52 Z" fill="#2d6a4f"/>
+        <path d="M2,-6 Q26,48 10,122 Q-14,96 -8,-6 Z" fill="#1b4332"/>
+        <path d="M18,2 Q76,-8 136,20 Q84,42 18,28 Z" fill="#40916c"/>
+        <path d="M52,36 C46,48 44,58 58,60 C68,58 66,48 60,36 Z" fill="#e8c796"/>
+        <circle cx="56" cy="61" r="3" fill="#b88b4a"/>
+        <path d="M72,30 C70,42 74,52 86,49 C94,46 88,36 80,28 Z" fill="#f4dca9"/>
+        <circle cx="82" cy="50" r="2.8" fill="#b88b4a"/>
+        <path d="M44,30 C26,12 14,32 34,40 C40,42 44,34 44,30 Z" fill="#c82333"/>
+        <path d="M48,30 C64,12 76,28 58,38 C52,40 48,34 48,30 Z" fill="#e03141"/>
+        <circle cx="46" cy="31" r="5" fill="#9e1926"/>
+        <path d="M44,34 L34,58 L41,54 L46,38 Z" fill="#c82333"/>
+        <path d="M48,34 L58,56 L50,54 L46,38 Z" fill="#e03141"/>
+        <circle cx="26" cy="52" r="4" fill="#d92638"/>
+        <circle cx="34" cy="58" r="3.5" fill="#b01c2b"/>
+        <circle cx="102" cy="24" r="3.8" fill="#d92638"/>
+        <circle cx="110" cy="29" r="3.2" fill="#b01c2b"/>
+    </svg>
+
+    <!-- Bottom-Right Fixed Santa Claus with Presents -->
+    <svg class="corner-santa w-24 sm:w-32" viewBox="0 0 130 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="6" y="88" width="24" height="24" rx="3" fill="#1d6f42"/>
+        <rect x="16" y="88" width="4" height="24" fill="#f4dca9"/>
+        <rect x="6" y="98" width="24" height="4" fill="#f4dca9"/>
+        <rect x="26" y="96" width="18" height="16" rx="2.5" fill="#e8c796"/>
+        <rect x="33.5" y="96" width="3" height="16" fill="#c82333"/>
+        <g class="santa-arm">
+            <path d="M52,58 C38,52 34,42 36,36" stroke="#c82333" stroke-width="11" stroke-linecap="round"/>
+            <circle cx="35" cy="34" r="6" fill="#ffffff"/>
+            <circle cx="34" cy="32" r="4.5" fill="#f7d3be"/>
+        </g>
+        <path d="M46,112 C46,72 104,72 104,112 Z" fill="#c82333"/>
+        <rect x="46" y="86" width="58" height="8" rx="2" fill="#2b1e1f"/>
+        <rect x="70" y="85" width="10" height="10" rx="2" fill="#f4dca9"/>
+        <circle cx="75" cy="66" r="19" fill="#ffffff"/>
+        <circle cx="75" cy="50" r="14" fill="#f7d3be"/>
+        <circle cx="70" cy="49" r="1.6" fill="#2b1e1f"/>
+        <circle cx="80" cy="49" r="1.6" fill="#2b1e1f"/>
+        <circle cx="75" cy="53" r="2.6" fill="#e89a9c"/>
+        <path d="M63,58 C68,55 75,61 75,58 C75,61 82,55 87,58 C84,65 66,65 63,58 Z" fill="#ffffff"/>
+        <path d="M59,44 C62,22 92,16 106,30 C98,32 94,40 91,44 Z" fill="#c82333"/>
+        <rect x="57" y="40" width="36" height="7" rx="3.5" fill="#ffffff"/>
+        <circle cx="107" cy="31" r="5" fill="#ffffff"/>
+    </svg>
+
+    <!-- Top-Right Sound Toggle -->
+    <button type="button" id="soundToggle" class="sound-btn" aria-label="Sesi aç veya kapat" title="Sesi Aç / Kapat">
+        <svg id="iconMuted" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2"/>
+        </svg>
+        <svg id="iconUnmuted" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/>
+        </svg>
+    </button>
+
+    <!-- ==========================================
+         STAGE 1: Intro (Navy Blue Gift Box)
+         ========================================== -->
+    <section id="screen-1" class="screen active text-center">
+        <h1 class="font-serif-gold text-3xl sm:text-5xl font-bold leading-tight max-w-xl mb-16 sm:mb-20 drop-shadow">
+            Yeni yıl için sana özel<br>bir şeyim var
+        </h1>
+
+        <div id="giftBoxBtn" class="gift-wrapper mb-7" role="button" tabindex="0" aria-label="Hediye kutusunu aç">
+            <svg width="240" height="230" viewBox="-40 -65 260 250" fill="none" xmlns="http://www.w3.org/2000/svg" style="overflow: visible !important;">
+                <!-- Navy Blue Box Body -->
+                <rect x="26" y="76" width="128" height="86" rx="10" fill="#162b4d"/>
+                <rect x="26" y="76" width="128" height="14" fill="#0f1e36" opacity="0.72"/>
+                <rect x="78" y="76" width="24" height="86" fill="#f4dca9"/>
+                <!-- Lid & Soft Cream/Gold Ribbon Bow -->
+                <g class="gift-lid">
+                    <path d="M90,46 C64,8 34,26 54,48 C66,58 84,50 90,46 Z" fill="none" stroke="#f4dca9" stroke-width="10" stroke-linecap="round"/>
+                    <path d="M90,46 C116,8 146,26 126,48 C114,58 96,50 90,46 Z" fill="none" stroke="#f4dca9" stroke-width="10" stroke-linecap="round"/>
+                    <rect x="16" y="44" width="148" height="36" rx="9" fill="#1e3d6b"/>
+                    <rect x="78" y="44" width="24" height="36" fill="#f4dca9"/>
+                </g>
+            </svg>
+        </div>
+
+        <p class="text-sm text-white/80 tracking-wide">
+            Açmak için hediyeye dokun
+        </p>
+    </section>
+
+    <!-- ==========================================
+         STAGE 2: Tree & Steady LED Fairy Lights
+         ========================================== -->
+    <section id="screen-2" class="screen text-center">
+        <h2 class="font-serif-gold text-3xl sm:text-4xl font-bold mb-1">
+            Bu yılbaşı ağacını süsle
+        </h2>
+        <p class="text-xs sm:text-sm text-white/80 mb-4">
+            Tepeye bir yıldız seç
+        </p>
+
+        <div class="w-full max-w-[235px] sm:max-w-[255px] mx-auto mb-5 select-none">
+            <svg id="treeSvg" viewBox="0 0 260 270" class="w-full h-auto block drop-shadow-2xl" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Trunk -->
+                <rect x="113" y="224" width="34" height="32" rx="5" fill="#7c4a2e"/>
+                <!-- Natural Festive Green Pine Tiers -->
+                <path d="M130,126 L30,230 Q130,242 230,230 Z" fill="#235d3a"/>
+                <path d="M130,78 L50,170 Q130,182 210,170 Z" fill="#2d7449"/>
+                <path d="M130,36 L74,114 Q130,126 186,114 Z" fill="#3a8b59"/>
+
+                <!-- Dotted White Garlands -->
+                <path d="M90,96 Q130,114 170,96" stroke="#ffffff" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round" opacity="0.85"/>
+                <path d="M70,152 Q130,174 190,152" stroke="#ffffff" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round" opacity="0.85"/>
+                <path d="M52,210 Q130,234 208,210" stroke="#ffffff" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round" opacity="0.85"/>
+
+                <!-- Warm LED Fairy Lights (Steady Glow on "Işıldat") -->
+                <g id="treeLeds">
+                    <circle class="led-bulb" cx="96" cy="99" r="3.8" fill="#ffe49e" style="color:#ffe49e;"/>
+                    <circle class="led-bulb" cx="116" cy="107" r="3.8" fill="#ffd166" style="color:#ffd166;"/>
+                    <circle class="led-bulb" cx="136" cy="108" r="3.8" fill="#fff0be" style="color:#fff0be;"/>
+                    <circle class="led-bulb" cx="156" cy="103" r="3.8" fill="#ffd166" style="color:#ffd166;"/>
+                    <circle class="led-bulb" cx="170" cy="96" r="3.8" fill="#ffe49e" style="color:#ffe49e;"/>
+
+                    <circle class="led-bulb" cx="76" cy="155" r="4.2" fill="#ffd166" style="color:#ffd166;"/>
+                    <circle class="led-bulb" cx="98" cy="164" r="4.2" fill="#fff0be" style="color:#fff0be;"/>
+                    <circle class="led-bulb" cx="122" cy="169" r="4.2" fill="#ffe49e" style="color:#ffe49e;"/>
+                    <circle class="led-bulb" cx="146" cy="169" r="4.2" fill="#ffd166" style="color:#ffd166;"/>
+                    <circle class="led-bulb" cx="170" cy="163" r="4.2" fill="#fff0be" style="color:#fff0be;"/>
+                    <circle class="led-bulb" cx="188" cy="153" r="4.2" fill="#ffe49e" style="color:#ffe49e;"/>
+
+                    <circle class="led-bulb" cx="58" cy="213" r="4.6" fill="#fff0be" style="color:#fff0be;"/>
+                    <circle class="led-bulb" cx="84" cy="222" r="4.6" fill="#ffd166" style="color:#ffd166;"/>
+                    <circle class="led-bulb" cx="110" cy="227" r="4.6" fill="#ffe49e" style="color:#ffe49e;"/>
+                    <circle class="led-bulb" cx="134" cy="229" r="4.6" fill="#ffd166" style="color:#ffd166;"/>
+                    <circle class="led-bulb" cx="160" cy="227" r="4.6" fill="#fff0be" style="color:#fff0be;"/>
+                    <circle class="led-bulb" cx="184" cy="222" r="4.6" fill="#ffd166" style="color:#ffd166;"/>
+                    <circle class="led-bulb" cx="204" cy="212" r="4.6" fill="#ffe49e" style="color:#ffe49e;"/>
+                </g>
+
+                <!-- Selected Top Star -->
+                <g id="topStarGroup" opacity="0" style="transition: opacity 0.35s ease;">
+                    <path id="topStarPath" d="M130,8 L137.5,26 L157,27.5 L142,40 L146.5,59 L130,49 L113.5,59 L118,40 L103,27.5 L122.5,26 Z" fill="#ffd166" stroke="#fff8eb" stroke-width="1.2"/>
+                </g>
+            </svg>
+        </div>
+
+        <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-5 flex-wrap">
+            <button type="button" class="star-card" data-star-color="#ffd166">
+                <svg class="w-7 h-7" viewBox="0 0 24 24" fill="#ffd166"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2z"/></svg>
+                <span class="text-xs font-medium text-white/90">Güneş</span>
+            </button>
+            <button type="button" class="star-card" data-star-color="#f497a9">
+                <svg class="w-7 h-7" viewBox="0 0 24 24" fill="#f497a9"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2z"/></svg>
+                <span class="text-xs font-medium text-white/90">Pembe</span>
+            </button>
+            <button type="button" class="star-card" data-star-color="#7cc6fe">
+                <svg class="w-7 h-7" viewBox="0 0 24 24" fill="#7cc6fe"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2z"/></svg>
+                <span class="text-xs font-medium text-white/90">Gökyüzü</span>
+            </button>
+            <button type="button" class="star-card" data-star-color="#c490e4">
+                <svg class="w-7 h-7" viewBox="0 0 24 24" fill="#c490e4"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2z"/></svg>
+                <span class="text-xs font-medium text-white/90">Lila</span>
+            </button>
+        </div>
+
+        <div class="flex items-center justify-center gap-3">
+            <button type="button" id="btnTwinkle" class="btn-soft text-sm">✨ Işıldat</button>
+            <button type="button" class="btn-green text-sm px-7" data-goto="3">İleri</button>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         STAGE 3: Polaroid & Typewriter Message
+         ========================================== -->
+    <section id="screen-3" class="screen">
+        <h2 class="font-serif-gold text-3xl sm:text-4xl font-bold mb-6 text-center">
+            Mutlu Yıllar
+        </h2>
+
+        <div class="w-full max-w-3xl flex flex-col md:flex-row items-center justify-center gap-7 md:gap-10 mb-7 px-2">
+            <div class="polaroid shrink-0">
+                <div class="w-full h-52 rounded-sm overflow-hidden bg-[#0b2244]">
+                    <img src="image.jpeg" alt="Mutlu Yıllar" class="w-full h-full object-cover" />
+                </div>
+                <p class="font-serif-gold italic text-center text-[#3a1f25] text-base mt-3" style="color:#3a1f25;">
+                    Mutlu Yıllar
+                </p>
+            </div>
+
+            <div class="message-card text-left">
+                <h3 class="font-serif-gold text-2xl font-bold mb-3" style="color:#98253a;">
+                    Mutlu Yıllar
+                </h3>
+                <p id="typewriterText" class="text-sm sm:text-[15px] leading-relaxed whitespace-pre-line min-h-[120px] typewriter-cursor"></p>
+                <div class="text-right font-serif-gold italic text-lg mt-5" style="color:#98253a;">
+                    Sevgiyle
+                </div>
+            </div>
+        </div>
+
+        <button type="button" class="btn-green text-sm px-8" data-goto="4">İleri</button>
+    </section>
+
+    <!-- ==========================================
+         STAGE 4: Snow Globe (NO House, Pine Tree + Lamp + Couple)
+         ========================================== -->
+    <section id="screen-4" class="screen text-center">
+        <svg class="sleigh-track" viewBox="0 0 240 60" fill="#ffffff" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M190,34 L198,26 L204,26 L208,34 L214,34 L214,42 L210,42 L208,36 L194,36 L192,44 L188,44 Z"/>
+            <path d="M156,34 L164,26 L170,26 L174,34 L180,34 L180,42 L176,42 L174,36 L160,36 L158,44 L154,44 Z"/>
+            <line x1="180" y1="36" x2="190" y2="36" stroke="#ffffff" stroke-width="1.5"/>
+            <line x1="128" y1="36" x2="156" y2="36" stroke="#ffffff" stroke-width="1.5"/>
+            <path d="M72,42 C82,42 122,42 132,34 L126,28 L108,30 L102,22 L90,22 L86,32 L72,34 Z"/>
+            <path d="M70,46 Q102,52 134,42" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        </svg>
+
+        <h2 class="font-serif-gold text-3xl sm:text-4xl font-bold mb-4">
+            Sana küçük bir hediye
+        </h2>
+
+        <div id="snowGlobe" class="globe-wrap mb-4" role="button" tabindex="0" aria-label="Kar küresini salla">
+            <svg viewBox="0 0 260 280" width="236" height="256" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <clipPath id="globeClip">
+                        <circle cx="130" cy="118" r="102"/>
+                    </clipPath>
+                    <radialGradient id="glassShine" cx="34%" cy="26%" r="72%">
+                        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+                        <stop offset="100%" stop-color="#9cc2f5" stop-opacity="0.1"/>
+                    </radialGradient>
+                    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="#fff4b8" stop-opacity="0.95"/>
+                        <stop offset="45%" stop-color="#f3d5a5" stop-opacity="0.38"/>
+                        <stop offset="100%" stop-color="#f3d5a5" stop-opacity="0"/>
+                    </radialGradient>
+                </defs>
+
+                <circle cx="130" cy="118" r="102" fill="#1e2b45"/>
+
+                <g clip-path="url(#globeClip)">
+                    <!-- Subtle Stars -->
+                    <circle cx="58" cy="56" r="1.4" fill="#fff8eb" opacity="0.75"/>
+                    <circle cx="156" cy="46" r="1.5" fill="#fff8eb" opacity="0.7"/>
+                    <circle cx="192" cy="70" r="1.3" fill="#fff8eb" opacity="0.6"/>
+
+                    <!-- Vintage Street Lamp -->
+                    <circle cx="108" cy="54" r="46" fill="url(#lampGlow)"/>
+                    <ellipse cx="108" cy="184" rx="10" ry="3.5" fill="#171b24"/>
+                    <path d="M103,184 L105,166 L111,166 L113,184 Z" fill="#1b202b"/>
+                    <rect x="105.5" y="66" width="5" height="102" fill="#191e27"/>
+                    <path d="M98,50 L118,50 L115,66 L101,66 Z" fill="#ffe785" opacity="0.94"/>
+                    <path d="M98,50 L118,50 L115,66 L101,66 Z" stroke="#171b24" stroke-width="2" fill="none"/>
+                    <path d="M94,50 L108,40 L122,50 Z" fill="#171b24"/>
+                    <circle cx="108" cy="39" r="2.4" fill="#171b24"/>
+                    <ellipse cx="108" cy="57" rx="5.5" ry="6.5" fill="#ffffff" opacity="0.9"/>
+
+                    <!-- Snowy Ground Mound -->
+                    <ellipse cx="86" cy="205" rx="96" ry="42" fill="#e8f0fc"/>
+                    <ellipse cx="186" cy="210" rx="96" ry="40" fill="#ffffff"/>
+
+                    <!-- Two Cute Figures Holding Hands (Brown Coat + Blue Beanie & Mint Coat + Pink Beanie) -->
+                    <g id="coupleFigurine">
+                        <!-- Guy -->
+                        <path d="M81,183 C81,178 90,178 92,183 L93,185 L81,185 Z" fill="#1f2937"/>
+                        <path d="M89,183 C89,179 98,179 100,184 L100,186 L88,186 Z" fill="#2c3e50"/>
+                        <path d="M84,152 L91,152 L90,180 L83,180 Z" fill="#3b82b6"/>
+                        <path d="M89,152 L96,152 L97,181 L90,181 Z" fill="#2f6f9f"/>
+                        <path d="M80,118 C79,112 93,110 96,118 L101,154 C101,156 80,158 76,152 Z" fill="#9c5a2b"/>
+                        <path d="M88,126 L106,138 L103,143 L84,132 Z" fill="#8b4d22"/>
+                        <circle cx="92" cy="107" r="9" fill="#f3ccb0"/>
+                        <circle cx="96" cy="106" r="1.2" fill="#2d1e17"/>
+                        <path d="M81,104 C81,92 98,91 100,102 Z" fill="#1e88c9"/>
+                        <rect x="80.5" y="100" width="19.5" height="4.5" rx="2.2" fill="#146ea6"/>
+                        <path d="M83,114 C88,119 96,118 98,114 L96,120 C92,123 85,122 82,118 Z" fill="#1e88c9"/>
+
+                        <!-- Girl -->
+                        <path d="M115,182 C115,177 124,178 125,183 L125,185 L113,185 Z" fill="#4a2e2e"/>
+                        <path d="M120,181 C120,177 129,177 130,182 L130,184 L119,184 Z" fill="#5c3a3a"/>
+                        <rect x="116" y="155" width="5.5" height="15" fill="#6b4444"/>
+                        <rect x="122" y="154" width="5.5" height="15" fill="#7d5151"/>
+                        <path d="M115,121 C116,114 130,115 131,124 L136,152 C129,158 113,158 108,152 Z" fill="#78c2be"/>
+                        <path d="M120,129 L105,138 L108,143 L123,134 Z" fill="#66b5b1"/>
+                        <circle cx="120" cy="112" r="8.5" fill="#f7d7be"/>
+                        <circle cx="116.5" cy="111" r="1.2" fill="#2d1e17"/>
+                        <path d="M126,108 C132,112 134,122 130,130 C127,128 126,120 124,114 Z" fill="#5c3a21"/>
+                        <path d="M115,106 C117,94 132,96 130,108 Z" fill="#f06292"/>
+                        <rect x="114" y="103" width="17" height="4.2" rx="2" fill="#ec407a" transform="rotate(14 122 105)"/>
+                        <circle cx="131.5" cy="100" r="3.8" fill="#f48fb1"/>
+                        <path d="M115,119 C120,123 126,122 128,118 L126,124 C122,127 116,126 114,122 Z" fill="#f06292"/>
+                        <circle cx="105.5" cy="140.5" r="3.6" fill="#f7d7be"/>
+                    </g>
+
+                    <!-- Pine Tree on Right (NO House) -->
+                    <path d="M178,80 L148,162 L208,162 Z" fill="#235d3a"/>
+                    <path d="M178,68 L156,125 L200,125 Z" fill="#327c4f"/>
+                    <circle cx="178" cy="64" r="4.8" fill="#ffd166"/>
+                    <circle cx="168" cy="118" r="2.6" fill="#f497a9"/>
+                    <circle cx="186" cy="134" r="2.6" fill="#ffd166"/>
+                    <circle cx="164" cy="148" r="2.6" fill="#7cc6fe"/>
+                </g>
+
+                <circle cx="130" cy="118" r="102" fill="url(#glassShine)" stroke="rgba(255,255,255,0.45)" stroke-width="3"/>
+                <path d="M62,78 A76,76 0 0,1 112,34" stroke="rgba(255,255,255,0.55)" stroke-width="5" stroke-linecap="round" fill="none"/>
+
+                <path d="M52,208 L208,208 L224,250 Q130,264 36,250 Z" fill="#dbe4f0"/>
+                <ellipse cx="130" cy="208" rx="78" ry="12" fill="#c5d1e3"/>
+            </svg>
+            <canvas id="globeSnowCanvas" class="absolute top-0 left-0 w-full h-full pointer-events-none" style="transform: translateZ(0); will-change: transform;"></canvas>
+        </div>
+
+        <button type="button" id="btnShake" class="btn-green text-sm px-8 mb-3">Salla</button>
+        <p class="text-xs sm:text-sm italic text-white/85 mb-5">
+            Mutlu Yıllar. Sen benim en güzel hediyemsin.
+        </p>
+
+        <div class="flex items-center justify-center gap-6">
+            <button type="button" class="text-xs sm:text-sm underline text-white/80 hover:text-white cursor-pointer" data-goto="1">
+                Baştan başla
+            </button>
+            <button type="button" class="btn-green text-sm px-6 py-2.5" data-goto="5">
+                Son bir şey
+            </button>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         STAGE 5: Envelope & Letter Modal
+         ========================================== -->
+    <section id="screen-5" class="screen text-center">
+        <h2 class="font-serif-gold text-3xl sm:text-4xl font-bold mb-1">
+            Sana küçük bir mektup
+        </h2>
+        <p class="text-xs sm:text-sm text-white/80 mb-8">
+            Okumanı istediğim bir şey daha var
+        </p>
+
+        <div id="envelopeBtn" class="envelope-btn mb-5" role="button" tabindex="0" aria-label="Zarfı aç">
+            <svg width="210" height="142" viewBox="0 0 210 142" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="6" width="202" height="130" rx="12" fill="#c9ae7a"/>
+                <path d="M4,132 L105,70 L206,132 Z" fill="#b89a64"/>
+                <path d="M4,10 L105,82 L206,10 Z" fill="#d4bc8c" stroke="#b89a64" stroke-width="1"/>
+                <path d="M105,88 C105,88 92,79 92,71 C92,66 96,63 100,63 C102.5,63 104,64.5 105,66.5 C106,64.5 107.5,63 110,63 C114,63 118,66 118,71 C118,79 105,88 105,88 Z" fill="#98253a"/>
+            </svg>
+        </div>
+
+        <p class="text-sm text-white/80 mb-8">
+            Açmak için zarfa dokun
+        </p>
+
+        <div class="flex items-center justify-center gap-4">
+            <button type="button" class="btn-soft text-sm px-7" data-goto="4">Geri</button>
+            <button type="button" class="btn-green text-sm px-7" data-goto="1">Baştan başla</button>
+        </div>
+    </section>
+
+    <!-- Letter Modal -->
+    <div id="letterModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-card text-left">
+            <h3 id="modalTitle" class="font-serif-gold text-2xl sm:text-3xl font-bold mb-4" style="color:#98253a;">
+                Senin için bir yılbaşı dileği
+            </h3>
+            <p class="text-sm sm:text-[15px] leading-relaxed text-[#3a1f25] mb-4">
+                Bu yılı geride bırakırken aklıma gelen ilk şey hep sen oluyorsun. Sesini duymak, yanında gülmek ve her şeye rağmen bana iyi gelmen bu yılın en güzel tarafıydı.
+            </p>
+            <p class="text-sm sm:text-[15px] leading-relaxed text-[#3a1f25] mb-6">
+                2027 sana huzur, sağlık ve kalbinden geçen tüm güzellikleri getirsin. El ele yürümeye, yeni anılar biriktirmeye ve her yeni günde senin yanında olmaya devam etmek en büyük dileğim. İyi ki varsın, mutlu yıllar sevgilim.
+            </p>
+            <div class="text-right font-serif-gold italic text-xl mb-7" style="color:#98253a;">
+                Sevgiyle ♡
+            </div>
+            <div class="text-center">
+                <button type="button" id="btnCloseModal" class="bg-[#2b1018] hover:bg-[#3f1723] text-white font-medium text-sm px-7 py-2.5 rounded-full transition cursor-pointer">
+                    Mektubu kapat
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            let audioCtx = null;
+            let isSoundOn = false;
+            let musicTimer = null;
+            let musicStep = 0;
+            let isGlobeActive = false;
+            let isGiftOpening = false;
+            let ledsOn = false;
+            let typewriterTimer = null;
+            let bgSnowMult = 1;
+
+            /* 1. Soft Web Audio API Chimes / Music Box */
+            function getCtx() {
+                try {
+                    const AC = window.AudioContext || window.webkitAudioContext;
+                    if (!AC) return null;
+                    if (!audioCtx) audioCtx = new AC();
+                    if (audioCtx.state === "suspended") audioCtx.resume().catch(() => {});
+                    return audioCtx;
+                } catch (e) {
+                    return null;
+                }
+            }
+
+            function playChime(freqs = [523.25, 659.25]) {
+                if (!isSoundOn) return;
+                try {
+                    const ctx = getCtx();
+                    if (!ctx) return;
+                    const now = ctx.currentTime;
+                    const filter = ctx.createBiquadFilter();
+                    filter.type = "lowpass";
+                    filter.frequency.setValueAtTime(1250, now);
+                    filter.connect(ctx.destination);
+
+                    freqs.forEach((f, idx) => {
+                        const t = now + idx * 0.11;
+                        const osc = ctx.createOscillator();
+                        const gain = ctx.createGain();
+                        osc.type = "sine";
+                        osc.frequency.setValueAtTime(f * 0.85, t);
+                        gain.gain.setValueAtTime(0.0001, t);
+                        gain.gain.linearRampToValueAtTime(0.035, t + 0.05);
+                        gain.gain.exponentialRampToValueAtTime(0.0001, t + 1.35);
+                        osc.connect(gain);
+                        gain.connect(filter);
+                        osc.start(t);
+                        osc.stop(t + 1.45);
+                    });
+                } catch (e) {}
+            }
+
+            const lullabyNotes = [
+                [261.63, 329.63, 392.00],
+                [493.88, 392.00],
+                [220.00, 329.63, 440.00],
+                [523.25, 392.00],
+                [174.61, 261.63, 349.23],
+                [196.00, 293.66, 392.00]
+            ];
+
+            function startMusicBox() {
+                if (!isSoundOn || musicTimer) return;
+                const playStep = () => {
+                    if (!isSoundOn || !isGlobeActive) {
+                        stopMusicBox();
+                        return;
+                    }
+                    playChime(lullabyNotes[musicStep % lullabyNotes.length]);
+                    musicStep++;
+                };
+                playStep();
+                musicTimer = setInterval(playStep, 2900);
+            }
+
+            function stopMusicBox() {
+                if (musicTimer) {
+                    clearInterval(musicTimer);
+                    musicTimer = null;
+                }
+            }
+
+            const soundToggle = document.getElementById("soundToggle");
+            const iconMuted = document.getElementById("iconMuted");
+            const iconUnmuted = document.getElementById("iconUnmuted");
+            if (soundToggle) {
+                soundToggle.addEventListener("click", () => {
+                    isSoundOn = !isSoundOn;
+                    iconMuted.classList.toggle("hidden", isSoundOn);
+                    iconUnmuted.classList.toggle("hidden", !isSoundOn);
+                    if (isSoundOn) {
+                        getCtx();
+                        playChime([523.25, 659.25, 783.99]);
+                        if (isGlobeActive) startMusicBox();
+                    } else {
+                        stopMusicBox();
+                    }
+                });
+            }
+
+            /* 2. Stage Navigation */
+            function goToScreen(num) {
+                document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+                const target = document.getElementById(`screen-${num}`);
+                if (target) target.classList.add("active");
+
+                if (num === 1) {
+                    isGiftOpening = false;
+                    const gift = document.getElementById("giftBoxBtn");
+                    if (gift) gift.classList.remove("opening");
+                }
+
+                if (num === 3) startTypewriter();
+
+                isGlobeActive = (num === 4);
+                if (num === 4) {
+                    resizeGlobeSnow();
+                    if (isSoundOn) startMusicBox();
+                } else {
+                    stopMusicBox();
+                }
+            }
+
+            document.querySelectorAll("[data-goto]").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    playChime([587.33, 783.99]);
+                    const num = Number(btn.getAttribute("data-goto"));
+                    if (!Number.isNaN(num)) goToScreen(num);
+                });
+            });
+
+            /* 3. Stage 1: Gift Box */
+            const giftBoxBtn = document.getElementById("giftBoxBtn");
+            if (giftBoxBtn) {
+                giftBoxBtn.addEventListener("click", () => {
+                    if (isGiftOpening) return;
+                    isGiftOpening = true;
+                    giftBoxBtn.classList.add("opening");
+                    playChime([523.25, 659.25, 783.99, 1046.5]);
+                    setTimeout(() => goToScreen(2), 750);
+                });
+            }
+
+            /* 4. Stage 2: Star Selector & Steady LED Lights */
+            const topStarGroup = document.getElementById("topStarGroup");
+            const topStarPath = document.getElementById("topStarPath");
+            document.querySelectorAll(".star-card").forEach(card => {
+                card.addEventListener("click", () => {
+                    document.querySelectorAll(".star-card").forEach(c => c.classList.remove("selected"));
+                    card.classList.add("selected");
+                    const color = card.getAttribute("data-star-color") || "#ffd166";
+                    if (topStarPath) topStarPath.setAttribute("fill", color);
+                    if (topStarGroup) topStarGroup.setAttribute("opacity", "1");
+                    playChime([659.25, 880]);
+                });
+            });
+
+            const btnTwinkle = document.getElementById("btnTwinkle");
+            const treeLeds = document.getElementById("treeLeds");
+            if (btnTwinkle && treeLeds) {
+                btnTwinkle.addEventListener("click", () => {
+                    ledsOn = !ledsOn;
+                    treeLeds.classList.toggle("tree-leds-on", ledsOn);
+                    btnTwinkle.classList.toggle("active-leds", ledsOn);
+                    bgSnowMult = ledsOn ? 1.45 : 1;
+                    playChime(ledsOn ? [783.99, 987.77, 1174.66] : [440]);
+                });
+            }
+
+            /* 5. Stage 3: Typewriter */
+            const cardMessage = "Yeni yılda da en güzel gülüşler, en huzurlu anlar ve en tatlı sürprizler hep seninle olsun.\nİyi ki yollarımız kesişmiş, iyi ki yanımdasın.";
+            function startTypewriter() {
+                const el = document.getElementById("typewriterText");
+                if (!el) return;
+                if (typewriterTimer) clearInterval(typewriterTimer);
+                el.textContent = "";
+                let idx = 0;
+                typewriterTimer = setInterval(() => {
+                    if (idx < cardMessage.length) {
+                        el.textContent += cardMessage.charAt(idx);
+                        idx++;
+                    } else {
+                        clearInterval(typewriterTimer);
+                        typewriterTimer = null;
+                    }
+                }, 38);
+            }
+
+            /* 6. Stage 4: Snow Globe Snow, Shake & Drag */
+            const gCanvas = document.getElementById("globeSnowCanvas");
+            const gCtx = gCanvas ? gCanvas.getContext("2d") : null;
+            let gFlakes = [];
+            let gMult = 1;
+
+            function resizeGlobeSnow() {
+                if (!gCanvas) return;
+                gCanvas.width = 236;
+                gCanvas.height = 256;
+                const count = window.innerWidth < 600 ? 34 : 46;
+                gFlakes = Array.from({ length: count }, () => ({
+                    x: Math.random() * 190 + 23,
+                    y: Math.random() * 180 + 20,
+                    r: Math.random() * 2.0 + 0.8,
+                    vy: Math.random() * 0.7 + 0.35,
+                    vx: (Math.random() - 0.5) * 0.45
+                }));
+            }
+
+            function animateGlobeSnow() {
+                if (gCtx && gCanvas && gCanvas.width > 0 && isGlobeActive) {
+                    gCtx.clearRect(0, 0, gCanvas.width, gCanvas.height);
+                    gCtx.save();
+                    gCtx.beginPath();
+                    gCtx.arc(118, 108, 92, 0, Math.PI * 2);
+                    gCtx.clip();
+                    gCtx.fillStyle = "rgba(255, 255, 255, 0.9)";
+                    gCtx.beginPath();
+                    for (let i = 0; i < gFlakes.length; i++) {
+                        const f = gFlakes[i];
+                        gCtx.moveTo(f.x + f.r, f.y);
+                        gCtx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+                        f.y += f.vy * gMult;
+                        f.x += f.vx * gMult;
+                        if (f.y > 202) { f.y = 18; f.x = Math.random() * 180 + 28; }
+                        if (f.x < 20) f.x = 212;
+                        if (f.x > 212) f.x = 20;
+                    }
+                    gCtx.fill();
+                    gCtx.restore();
+                }
+                requestAnimationFrame(animateGlobeSnow);
+            }
+
+            function triggerShake() {
+                const globe = document.getElementById("snowGlobe");
+                if (globe) {
+                    globe.classList.remove("shaking");
+                    void globe.offsetWidth;
+                    globe.classList.add("shaking");
+                }
+                playChime([392.00, 493.88, 523.25, 659.25, 783.99]);
+                gMult = 4.0;
+                bgSnowMult = 1.9;
+                setTimeout(() => {
+                    gMult = 1;
+                    bgSnowMult = ledsOn ? 1.45 : 1;
+                }, 2500);
+            }
+
+            const snowGlobe = document.getElementById("snowGlobe");
+            const btnShake = document.getElementById("btnShake");
+            if (snowGlobe) {
+                let startX = 0;
+                let dragging = false;
+                snowGlobe.addEventListener("pointerdown", (e) => {
+                    startX = e.clientX;
+                    dragging = true;
+                });
+                snowGlobe.addEventListener("pointermove", (e) => {
+                    if (!dragging) return;
+                    if (Math.abs(e.clientX - startX) > 28) {
+                        dragging = false;
+                        triggerShake();
+                    }
+                });
+                snowGlobe.addEventListener("pointerup", () => { dragging = false; });
+                snowGlobe.addEventListener("click", triggerShake);
+            }
+            if (btnShake) btnShake.addEventListener("click", triggerShake);
+
+            /* 7. Stage 5: Envelope & Modal */
+            const envelopeBtn = document.getElementById("envelopeBtn");
+            const letterModal = document.getElementById("letterModal");
+            const btnCloseModal = document.getElementById("btnCloseModal");
+
+            if (envelopeBtn && letterModal) {
+                envelopeBtn.addEventListener("click", () => {
+                    playChime([523.25, 659.25, 783.99]);
+                    letterModal.classList.add("open");
+                });
+            }
+            if (btnCloseModal && letterModal) {
+                btnCloseModal.addEventListener("click", () => {
+                    playChime([440]);
+                    letterModal.classList.remove("open");
+                });
+            }
+            if (letterModal) {
+                letterModal.addEventListener("click", (e) => {
+                    if (e.target === letterModal) letterModal.classList.remove("open");
+                });
+            }
+
+            /* 8. Gentle Background Snowfall */
+            const bgCanvas = document.getElementById("bgSnowCanvas");
+            const bCtx = bgCanvas ? bgCanvas.getContext("2d") : null;
+            let bgFlakes = [];
+            let bgAngle = 0;
+
+            function resizeBgSnow() {
+                if (!bgCanvas) return;
+                const dpr = Math.min(window.devicePixelRatio || 1, 1);
+                const w = window.innerWidth;
+                const h = window.innerHeight;
+                bgCanvas.width = Math.floor(w * dpr);
+                bgCanvas.height = Math.floor(h * dpr);
+                if (bCtx) bCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                const targetCount = w < 600 ? 28 : 48;
+                bgFlakes = Array.from({ length: targetCount }, () => ({
+                    x: Math.random() * w,
+                    y: Math.random() * h,
+                    r: Math.random() * 2.0 + 0.9,
+                    d: Math.random() * 0.72 + 0.38
+                }));
+            }
+
+            function animateBgSnow() {
+                if (bCtx && bgCanvas) {
+                    const w = window.innerWidth;
+                    const h = window.innerHeight;
+                    bCtx.clearRect(0, 0, w, h);
+                    bCtx.fillStyle = "rgba(255, 255, 255, 0.65)";
+                    bCtx.beginPath();
+                    bgAngle += 0.004;
+                    const driftX = Math.sin(bgAngle) * 0.42;
+                    for (let i = 0; i < bgFlakes.length; i++) {
+                        const f = bgFlakes[i];
+                        bCtx.moveTo(f.x + f.r, f.y);
+                        bCtx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+                        f.y += (f.d * f.d + 0.42) * bgSnowMult;
+                        f.x += driftX;
+                        if (f.y > h) {
+                            f.y = -6;
+                            f.x = Math.random() * w;
+                        }
+                    }
+                    bCtx.fill();
+                }
+                requestAnimationFrame(animateBgSnow);
+            }
+
+            window.addEventListener("resize", resizeBgSnow);
+            resizeBgSnow();
+            resizeGlobeSnow();
+            animateBgSnow();
+            animateGlobeSnow();
+        });
+    </script>
+</body>
+</html>
